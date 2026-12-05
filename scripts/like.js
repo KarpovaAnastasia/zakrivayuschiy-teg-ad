@@ -1,7 +1,7 @@
+
 /* этот скрипт использует такие имена классов:
 ✦ like-icon — для svg-иконки анимированного сердца
 ✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
 ✦ card__icon-button — для кнопки, оборачивающей иконку
 ✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
 ✦ button__text — для обозначения текстового элемента внутри кнопки
@@ -13,29 +13,43 @@ const likeButtonArray = document.querySelectorAll('.card__like-button');
 const iconButtonArray = document.querySelectorAll('.card__icon-button');
 
 iconButtonArray.forEach((iconButton, index) => {
-  iconButton.onclick = () =>
-    toggleIsLiked(likeHeartArray[index], likeButtonArray[index]);
+    iconButton.onclick = () =>
+        toggleIsLiked(likeHeartArray[index], likeButtonArray[index]);
 });
 
 likeButtonArray.forEach((button, index) => {
-  button.onclick = () => toggleIsLiked(likeHeartArray[index], button);
+    button.onclick = () => toggleIsLiked(likeHeartArray[index], button);
 });
 
 function toggleIsLiked(heart, button) {
-  heart.classList.toggle('is-liked');
-  setButtonText(heart, button);
+    heart.classList.toggle('is-liked');
+    setButtonText(heart, button);
 }
 
 function setButtonText(heart, button) {
-  if ([...heart.classList].includes('is-liked')) {
-    setTimeout(
-      () => (button.querySelector('.button__text').textContent = 'Unlike'),
-      500
-    );
-  } else {
-    setTimeout(
-      () => (button.querySelector('.button__text').textContent = 'Like'),
-      500
-    );
-  }
+    if ([...heart.classList].includes('is-liked')) {
+        setTimeout(
+            () => (button.querySelector('.button__text').textContent = 'Unlike'),
+            500
+        );
+    } else {
+        setTimeout(
+            () => (button.querySelector('.button__text').textContent = 'Like'),
+            500
+        );
+    }
 }
+
+/* Диалоговое окно */
+
+const dialog = document.querySelector('.dialog');
+const saveButton = document.querySelector('.save-button');
+const dialogButton = document.querySelector('.dialog__button');
+
+saveButton.addEventListener('click', () => {
+    dialog.showModal();
+});
+
+dialogButton.addEventListener('click', () => {
+    dialog.close();
+});

@@ -1,18 +1,336 @@
+
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
+</head>
+
+<body class="page">
+    <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="floppy" viewBox="0 0 21 21">
+            <rect width="1.61538" height="1.61538" fill="black" />
+            <rect y="1.61523" width="1.61538" height="1.61538" fill="black" />
+            <rect y="3.23047" width="1.61538" height="1.61538" fill="black" />
+            <rect y="4.8457" width="1.61538" height="1.61538" fill="black" />
+            <rect y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect y="8.07715" width="1.61538" height="1.61538" fill="black" />
+            <rect y="9.69238" width="1.61538" height="1.61538" fill="black" />
+            <rect y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect y="12.9229" width="1.61538" height="1.61538" fill="black" />
+            <rect y="14.5381" width="1.61538" height="1.61538" fill="black" />
+            <rect y="16.1543" width="1.61538" height="1.61538" fill="black" />
+            <rect y="17.7695" width="1.61538" height="1.61538" fill="black" />
+            <rect y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="12.9231" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="9.69235" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="8.07688" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="6.46152" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="4.84616" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="1.61533" y="0" width="1.61538" height="1.61538" fill="black" />
+            <rect x="17.7693" y="1.61523" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="3.23047" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="1.61523" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="4.8457" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="3.23047" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="1.61523" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="4.8457" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="3.23047" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="1.61523" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="4.8457" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="12.9231" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="9.69235" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="8.07688" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="6.46152" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="4.84616" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="6.46191" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="12.9231" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="9.69235" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="8.07688" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="6.46152" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="4.84616" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="11.3076" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="12.9229" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="12.9229" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="14.5381" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="14.5381" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="16.1543" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="16.1543" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="17.7695" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="17.7695" width="1.61538" height="1.61538" fill="black" />
+            <rect x="17.7693" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="16.1539" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="14.5384" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="12.9231" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="11.3077" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="9.69235" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="8.07688" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="6.46152" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="4.84616" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="3.23081" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="1.61533" y="19.3848" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="19.3846" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="17.7694" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="16.1541" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="14.5389" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="12.9227" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="11.3075" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="9.69223" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="8.077" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="6.46176" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="4.84653" width="1.61538" height="1.61538" fill="black" />
+            <rect x="19.3846" y="3.23032" width="1.61538" height="1.61538" fill="black" />
+        </symbol>
+    </svg>
+
+    <header class="header">
+        <a class="header__logo" href="#0" aria-label="На главную">
+            &lt;/&gt;
+        </a>
+        <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+
+    <main class="main">
+        <section class="cards">
+            <article class="card">
+                <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--start" src="./images/c1.jpg" alt="Рабочее место с беспорядком" />
+                    <span class="card__label">#начало</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+                    <p class="card__text">В начале всё казалось новым и немного непривычным. Было интересно узнать, что ждёт впереди, но пока сложно было представить, сколько всего предстоит освоить. Главное — я сделала первый шаг и решила не останавливаться.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--blank" src="./images/c2.jpg" alt="Чистый лист бумаги" />
+                    <span class="card__label">#любопытство</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? А вдруг будет слишком сложно? Что, если я не справлюсь?</p>
+                    <p class="card__text">Постепенно я начала знакомиться с HTML и CSS. Сначала даже простые вещи требовали внимания, приходилось возвращаться к материалам и разбираться заново. Но особенно приятно было видеть, как из строк кода постепенно получается настоящая страница.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">1 спринт: А если не получится?</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--doubt" src="./images/c3.jpg" alt="Человек, испытывающий сомнения" />
+                    <span class="card__label">#сомнения</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.</p>
+                    <p class="card__text">Первый проект заставил меня задуматься, действительно ли я всё поняла. Иногда ошибки казались непонятными, а решение не находилось сразу. Но я постепенно поняла: не обязательно знать всё заранее. Иногда достаточно просто продолжать искать ответ.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--ideal" src="./images/c4.jpg" alt="Рабочие материалы и заметки" />
+                    <span class="card__label">#упорство</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.</p>
+                    <p class="card__text">Чем больше я узнавала, тем отчётливее понимала, сколько ещё предстоит изучить. Хотелось сделать всё правильно с первого раза, но не всегда получалось. Пришлось учиться относиться к ошибкам спокойнее и воспринимать их как часть процесса.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--team" src="./images/c5.jpg" alt="Коллеги работают вместе" />
+                    <span class="card__label">#поддержка</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали себя одними против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли?</p>
+                    <p class="card__text">Учиться самостоятельно бывает непросто. Иногда очень помогает понимание, что другие тоже проходят через похожие трудности. Обсуждения, подсказки и возможность посмотреть на задачу под другим углом делают путь гораздо легче.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--strategy" src="./images/c6.jpg" alt="Необычный путь или обходная дорога" />
+                    <span class="card__label">#эксперименты</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">На курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.</p>
+                    <p class="card__text">Бывали задачи, к которым не удавалось сразу подобрать решение. Приходилось пробовать разные способы, перечитывать теорию и проверять свои предположения. Я стала понимать, что в разработке важно не только знать правила, но и уметь искать подход.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--tired" src="./images/c7.jpg" alt="Уставший человек за работой" />
+                    <span class="card__label">#перезагрузка</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали.</p>
+                    <p class="card__text">Иногда казалось, что информации слишком много и всё смешалось в голове. В такие моменты хотелось отложить задачу и просто отдохнуть. Но после перерыва я возвращалась и замечала, что то, что раньше казалось сложным, постепенно становится понятнее.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2 class="card__title">«Сейчас я здесь»</h2>
+                <div class="card__image-container">
+                    <img class="card__image card__image--future" src="./images/c8.jpg" alt="Рассвет над горизонтом" />
+                    <span class="card__label">#движение</span>
+                </div>
+                <div class="card__content">
+                    <p class="card__text">Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Впереди ещё много материала про красотищу. С окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.</p>
+                    <p class="card__text">Теперь я могу посмотреть назад и увидеть, сколько всего уже пройдено. Конечно, впереди ещё много нового, и я пока не знаю ответов на все вопросы. Но теперь я точно знаю, что могу разбираться, учиться на ошибках и двигаться дальше.</p>
+                    <div class="card__actions">
+                        <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+                        <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                                <g class="heart">
+                                    <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                                    <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                                    <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                                </g>
+                                <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <button class="button save-button" type="button">
+                <svg class="floppy-icon" viewBox="0 0 21 21" aria-hidden="true">
+                    <use href="#floppy"></use>
+                </svg>
+                <span class="button__text">Сохранить на память</span>
+            </button>
+        </footer>
+    </main>
+
+    <dialog class="dialog">
+        <div class="dialog__content">
+            <svg class="floppy-icon" viewBox="0 0 21 21" aria-hidden="true">
+                <use href="#floppy"></use>
+            </svg>
+            <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
+        </div>
+        <button class="button dialog__button" type="button">
+            <span class="button__text">ОК</span>
+        </button>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
-  </body>
+</body>
 </html>

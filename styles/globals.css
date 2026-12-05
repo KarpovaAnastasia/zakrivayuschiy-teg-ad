@@ -1,15 +1,13 @@
-/* В этом файле уже написаны некоторые базовые стили, которые сбрасывают или преобразуют дефольное браузерное поведение.
-Здесь же лежит утилитарный класс visually-hidden на случай, если нужно скрыть какой-то элемент, но оставить доступным для скринридера.
-Вы можете изменять этот файл или дополнять. Но скорее всего, вам это не потребуется. */
+/* Сброс стандартных стилей браузера */
 
 *,
-*::after,
-*::before {
-  box-sizing: border-box;
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
+    margin: 0;
 }
 
 h1,
@@ -21,33 +19,36 @@ h6,
 p,
 ul,
 ol,
-li {
-  margin: 0;
-  padding: 0;
+li,
+blockquote {
+    margin: 0;
+    padding: 0;
 }
 
 a {
-  color: inherit;
+    color: inherit;
 }
 
 button,
 input {
-  color: currentColor;
-  font-family: inherit;
-  font-size: inherit;
+    font: inherit;
+    color: inherit;
 }
 
 ul,
 ol {
-  list-style: none;
+    list-style: none;
 }
 
+/* Класс для скрытия элементов от пользователей,
+   но сохранения их доступности для скринридеров */
+
 .visually-hidden {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  white-space: nowrap;
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
 }

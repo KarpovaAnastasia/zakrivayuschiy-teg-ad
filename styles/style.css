@@ -1,16 +1,367 @@
-/* Здесь вы напишете основную часть стилей страницы.
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
+/* Основные стили проекта */
 
-*/
+/* Страница */
 
 .page {
-  min-inline-size: 320px;
-  min-block-size: 100dvb;
+    min-inline-size: 320px;
+    min-block-size: 100dvb;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    background-image: var(--background-image);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: var(--main-font);
+    font-weight: var(--main-font-weight);
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+/* Шапка */
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    inline-size: min(100% - 40px, var(--content-width));
+    min-block-size: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 2px solid var(--text-color);
+    background-color: var(--background-color);
+}
+
+.header__logo {
+    color: var(--text-color);
+    font-family: var(--accent-font);
+    font-size: clamp(2rem, 1.2rem + 4vw, 4rem);
+    line-height: 1;
+    text-decoration: none;
+}
+
+.header__title {
+    color: var(--text-color);
+    font-family: var(--accent-font);
+    font-size: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Основное содержимое */
+
+.main {
+    inline-size: 100%;
+}
+
+/* Секция карточек */
+
+.cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 50px;
+    padding-block-end: 100px;
+}
+
+/* Карточка */
+
+.card {
+    inline-size: min(100% - 40px, var(--content-width));
+    border: 2px solid var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Заголовок карточки */
+
+.card__title {
+    display: flex;
+    align-items: center;
+    min-block-size: 60px;
+    padding: 5px 10px;
+    font-size: 18px;
+    font-variation-settings: "wght" var(--card-title-font-weight);
+    line-height: 1.3;
+}
+
+/* Изображение и подпись */
+
+.card__image-container {
+    position: relative;
+    border-block: 2px solid var(--text-color);
+    overflow: hidden;
+}
+
+.card__image {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+}
+
+/* Чёрно-белые фильтры изображений */
+
+.card__image--start {
+    filter: grayscale(1);
+}
+
+.card__image--blank {
+    filter: grayscale(1) contrast(1.3);
+}
+
+.card__image--doubt {
+    filter: grayscale(1) brightness(0.75);
+}
+
+.card__image--ideal {
+    filter: grayscale(1) brightness(1.2);
+}
+
+.card__image--team {
+    filter: grayscale(1) contrast(1.5);
+}
+
+.card__image--strategy {
+    filter: grayscale(1) blur(1px);
+}
+
+.card__image--tired {
+    filter: grayscale(1) contrast(0.7);
+}
+
+.card__image--future {
+    filter: grayscale(1) contrast(1.2) brightness(0.9);
+}
+
+.card__label {
+    position: absolute;
+    z-index: 1;
+    top: 25px;
+    right: 25px;
+    color: var(--background-color);
+    font-family: var(--accent-font);
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+    opacity: 0.5;
+    mix-blend-mode: hard-light;
+    text-shadow: 1px 1px 0 var(--text-color), -1px -1px 0 var(--text-color), 1px -1px 0 var(--text-color), -1px 1px 0 var(--text-color);
+}
+
+@supports (-webkit-text-stroke: 1px var(--text-color)) {
+    .card__label {
+        -webkit-text-stroke: 1px var(--text-color);
+        text-shadow: none;
+    }
+}
+
+/* Текст карточки */
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px;
+}
+
+.card__text {
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+/* Кнопки карточки */
+
+.card__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.card__like-button {
+    min-inline-size: 130px;
+    padding: 9px 12px;
+    border: 2px solid var(--text-color);
+    background-color: transparent;
+    color: var(--text-color);
+    font-family: var(--accent-font);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.card__icon-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 38px;
+    block-size: 38px;
+    padding: 0;
+    border: 2px solid transparent;
+    background-color: transparent;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+    .card__icon-button:focus {
+        outline: none;
+    }
+
+    .card__icon-button:focus-visible {
+        border-color: var(--accent-color);
+    }
+
+.like-icon {
+    display: block;
+    inline-size: 39px;
+    block-size: 36px;
+}
+
+/* Общие стили кнопок */
+
+.button {
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px;
+    border: 2px solid var(--text-color);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--accent-font);
+    font-size: 14px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+    .button::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: var(--text-color);
+        transform: translateX(-100%);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .button:hover::before {
+        transform: translateX(0);
+    }
+
+    .button:focus {
+        outline: none;
+    }
+
+    .button:focus-visible {
+        box-shadow: 2px 2px 0 var(--accent-color);
+    }
+
+.button__text {
+    position: relative;
+    z-index: 1;
+    display: block;
+    color: white;
+    mix-blend-mode: difference;
+}
+
+/* Иконка дискеты */
+
+.floppy-icon {
+    position: relative;
+    z-index: 1;
+    display: block;
+    flex-shrink: 0;
+    inline-size: 21px;
+    block-size: 21px;
+
+}
+
+/* Нижняя кнопка */
+
+.footer {
+    display: flex;
+    justify-content: center;
+    inline-size: 100%;
+    padding-block-end: 100px;
+}
+
+.save-button {
+    inline-size: 335px;
+    block-size: 55px;
+    margin-inline: auto;
+}
+
+/* Диалоговое окно */
+
+.dialog {
+    display: none;
+    box-sizing: border-box;
+    inline-size: min(100% - 40px, 353px);
+    max-inline-size: calc(100% - 40px);
+    margin: auto;
+    padding: 30px;
+    border: 2px solid var(--text-color);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+    .dialog[open] {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+.dialog__content {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+    .dialog__content .floppy-icon {
+        inline-size: 39px;
+        block-size: 39px;
+    }
+
+.dialog__text {
+    margin: 0;
+    font-family: var(--accent-font);
+    font-size: 14px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.dialog__button {
+    inline-size: 100%;
+    min-block-size: 38px;
+    padding: 8px 20px;
+}
+
+/* Затемнение фона */
+
+.dialog::backdrop {
+    background-color: rgb(0 0 0 / 0.75);
+}
+
+/* Мобильная версия */
+
+@media (width <= 375px) {
+    .save-button {
+        flex-direction: column;
+        inline-size: min(306px, calc(100% - 40px));
+        block-size: 84px;
+        gap: 8px;
+        padding: 10px;
+    }
+}
+/* Скрытый SVG-спрайт */
+
+.svg-sprite {
+    position: absolute;
+    inline-size: 0;
+    block-size: 0;
+    overflow: hidden;
 }
